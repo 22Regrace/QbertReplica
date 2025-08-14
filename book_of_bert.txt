@@ -1,0 +1,50 @@
+Project Leap style guide aka THE BOOK OF BERT:
+
+NAMING CONVENTIONS
+.cpp/.h files and projects:		FooBar (NO SPACES RILEY)
+Data files (.txt, .bin, etc):		foo_bar (NO SPACES RILEY)
+Pointers: 				pFooBar
+Static Variables: 			sFooBar
+Booleans: 				isFooBar
+Arrays:					arrFooBar
+Buffers:				bufFooBar
+Other Variables: 			fooBar
+Functions:				FooBar
+Classes/Structs:			FooBar
+Member Variables:			mFooBar
+Member Functions/Methods:		(prefix)FooBar
+Typedefs:				FooBarT
+Enums:					FOO_BAR
+Variables of Enum Types:		FooBar
+#Defines/constants:			FOO_BAR
+Windows/Renderers/FILEs (types 
+that are always technically pointers):	(no p)FooBar	
+
+COMMENTING CONVENTIONS
+- Comments on the line above small blocks of code
+which perform the same action
+- Comments on the line above any line of code that is
+deemed confusing or hard to understand
+- Function comments in header files, not in .cpp file function definitions
+
+FORMATTING CONVENTIONS
+Curly Braces:
+- Start brace goes on the same line as code, end
+brace goes on the line after the last line of code
+- No white space after bracket
+- NO ONE LINE IF STATEMENTS
+Ex. if (fooBar) {
+	code;
+    }
+
+CHANGELIST CONVENTIONS
+- Use [NEW FILE(S)] for adding a file
+- Use [EDIT] for changing an existing file
+- Use [DELETE] for removing an existing file
+- Use [BUG FIX] for editing a file for the purpose of fixing a bug
+
+
+
+
+
+
